@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Web Application Tool
+title: Web Application Toolbox
 permalink: /webapp.html
 ---
 
@@ -15,7 +15,7 @@ permalink: /webapp.html
       <span style="color: #ccc; font-size: 0.9em;">|</span>
       <a href="{{ '/tutorials.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Tutorial Videos</a>
       <span style="color: #ccc; font-size: 0.9em;">|</span>
-      <span style="color: #333; font-weight: bold; font-size: 0.9em; border-bottom: 2px solid #1b365d;" aria-current="page">Web Application Tool</span>
+      <span style="color: #333; font-weight: bold; font-size: 0.9em; border-bottom: 2px solid #1b365d;" aria-current="page">Web Application Toolbox</span>
     </div>
   </div>
 
