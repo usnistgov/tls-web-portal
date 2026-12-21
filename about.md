@@ -9,9 +9,11 @@ permalink: /about.html
   <div style="background-color: #f9f9f9; border-left: 4px solid #1b365d; padding: 12px 20px; margin-bottom: 35px; border-radius: 4px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
     <strong style="color: #1b365d; font-size: 1em;">Portal Navigation:</strong>
     <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-      <a href="{{ '/' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">&larr; Home</a>
+      <a href="{{ '/' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Home</a>
       <span style="color: #ccc; font-size: 0.9em;">|</span>
-      <a href="{{ '/tutorials.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Tutorials</a>
+      <span style="color: #333; font-weight: bold; font-size: 0.9em; border-bottom: 2px solid #1b365d;" aria-current="page">About Project</span>
+      <span style="color: #ccc; font-size: 0.9em;">|</span>
+      <a href="{{ '/tutorials.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Tutorial Videos</a>
       <span style="color: #ccc; font-size: 0.9em;">|</span>
       <a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Web Application Tool</a>
     </div>
