@@ -15,7 +15,7 @@ permalink: /about.html
       <span style="color: #ccc; font-size: 0.9em;">|</span>
       <a href="{{ '/tutorials.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Tutorial Videos</a>
       <span style="color: #ccc; font-size: 0.9em;">|</span>
-      <a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Web Application Tool</a>
+      <a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Web Application Toolbox</a>
     </div>
   </div>
 
