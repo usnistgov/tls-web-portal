@@ -43,7 +43,7 @@ permalink: /webapp.html
     <div style="display: flex; gap: 20px; flex-wrap: wrap; border-top: 1px solid #d0e0f0; padding-top: 20px;">
       <div style="flex: 1; min-width: 240px;">
         <strong style="color: #1b365d; font-size: 0.9em; display: block; margin-bottom: 5px;">Documentation:</strong>
-        <a href="[Insert Analysis Manual PDF URL Here]" target="_blank" style="color: #1b365d; font-size: 0.9em; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center;">
+        <a href="{{ '/assets/TLSwebapp_PractitionerVersion_UserManual.pdf' | relative_url }}" target="_blank" style="color: #1b365d; font-size: 0.9em; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center;">
           <svg style="width:16px; height:16px; margin-right:6px; fill:#1b365d;" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
           Download User Manual (PDF)
         </a>
