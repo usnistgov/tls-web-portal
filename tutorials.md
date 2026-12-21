@@ -35,7 +35,7 @@ permalink: /tutorials.html
         <span style="color: #ccc; font-size: 0.9em;">|</span>
         <span style="color: #333; font-weight: bold; font-size: 0.9em; border-bottom: 2px solid #1b365d;" aria-current="page">Tutorial Videos</span>
         <span style="color: #ccc; font-size: 0.9em;">|</span>
-        <a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Web Application Tool</a>
+        <a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none; font-weight: bold; font-size: 0.9em;">Web Application Toolbox</a>
       </div>
     </div>
 
