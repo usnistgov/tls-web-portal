@@ -16,7 +16,7 @@ The NIST Terrestrial Laser Scanner (TLS) web portal contains resources for perfo
 
 {: style="text-align: center;"}
 
-* <strong style="display: block; margin-bottom: 5px; font-size: 1.5em;"><a href="{{ '/about.html' | relative_url }}" style="color: #1b365d; text-decoration: none;">About</a></strong>Project background and citations
+* <strong style="display: block; margin-bottom: 5px; font-size: 1.5em;"><a href="{{ '/about.html' | relative_url }}" style="color: #1b365d; text-decoration: none;">About the Project</a></strong>Project background and citations
 * <strong style="display: block; margin-bottom: 5px; font-size: 1.5em;"><a href="{{ '/tutorials.html' | relative_url }}" style="color: #1b365d; text-decoration: none;">Tutorials</a></strong>Find links to tutorial videos
 * <strong style="display: block; margin-bottom: 5px; font-size: 1.5em;"><a href="{{ '/webapp.html' | relative_url }}" style="color: #1b365d; text-decoration: none;">Web Application Toolbox</a></strong>Use our online tools to process and analyze your data
 {: style="display: flex; justify-content: center; flex-wrap: nowrap; text-align: center; gap: 70px; list-style-type: none; margin: 80px auto;"}
